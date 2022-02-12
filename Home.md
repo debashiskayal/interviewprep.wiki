@@ -13,7 +13,7 @@ Bear with me as I update and reupdate the wiki.
 ### *   Google
         Googlyness
 ### *   MSFT
-### *   Sys Design
+### *   [Sys Design](https://github.com/debashiskayal/interviewprep/wiki/System-Design)
 ### *   Coding
 ### *   System Architecture (specific to SysArch roles)
 ### * TProgM
