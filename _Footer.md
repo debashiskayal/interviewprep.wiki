@@ -1,1 +1,1 @@
-[Home](https://github.com/debashiskayal/interviewprep/wiki)Go Home
+[Home](https://github.com/debashiskayal/interviewprep/wiki)
