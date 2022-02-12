@@ -1,6 +1,4 @@
-Welcome to the interviewprep wiki!
-Welcome to the interview prep wiki!
-This is the place where I collate all my treasure trove of resources to be used for interview preparations. I will mainly focus on TPM, SDM, Eng Mgr and Prog Mgr roles.
+Welcome to the interview prep wiki! This is the place where I collate all my treasure trove of resources to be used for interview preparations. I will mainly focus on TPM, SDM, Eng Mgr, and Prog Mgr roles.
 
 Bear with me as I update and reupdate the wiki.
 
@@ -14,7 +12,7 @@ Bear with me as I update and reupdate the wiki.
         Googlyness
 ### *   MSFT
 ### *   [Sys Design](https://github.com/debashiskayal/interviewprep/wiki/System-Design)
-### *   Coding
+### *   [Coding](https://github.com/debashiskayal/interviewprep/wiki/Coding)
 ### *   System Architecture (specific to SysArch roles)
 ### * TProgM
 ### * ProgM
